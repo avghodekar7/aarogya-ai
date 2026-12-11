@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build and generated files
+dist/
+build/
+.expo/
+coverage/
+
+# Python
+*.pyc
+.pytest_cache/
+
+# VS Code: share root team settings, ignore personal files
+/.vscode/*
+!/.vscode/extensions.json
+!/.vscode/settings.json
+
+# IDE and OS
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
