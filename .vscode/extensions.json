@@ -4,6 +4,8 @@
     "ms-python.vscode-pylance",
     "dbaeumer.vscode-eslint",
     "esbenp.prettier-vscode",
-    "expo.vscode-expo-tools"
+    "expo.vscode-expo-tools",
+    "msjsdiag.vscode-react-native",
+    "eamodio.gitlens"
   ]
 }
